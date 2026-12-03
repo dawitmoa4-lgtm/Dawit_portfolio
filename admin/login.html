@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Dawit Portfolio</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-box">
+
+            <h1>Dawit<span>.</span></h1>
+            <h2>Admin Login</h2>
+            <p>Sign in to manage your portfolio</p>
+
+            <form id="loginForm">
+
+                <label>Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter username"
+                    required
+                >
+
+                <label>Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter password"
+                    required
+                >
+
+                <button type="submit" id="loginButton">
+                    Login
+                </button>
+
+                <p id="loginStatus"></p>
+
+            </form>
+
+            <!-- FORGOT PASSWORD -->
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="/admin/forgot-password"
+                   style="color: #2563eb; text-decoration: none; font-size: 16px;">
+                    Forgot Password?
+                </a>
+            </div>
+
+            <!-- BACK TO PORTFOLIO -->
+            <div style="text-align: center; margin-top: 18px;">
+                <a href="/">Back to Portfolio</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+
+</body>
+</html>

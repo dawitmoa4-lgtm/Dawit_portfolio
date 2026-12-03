@@ -1,0 +1,98 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #071b36, #1677d2);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-container {
+    width: 100%;
+    padding: 20px;
+}
+
+.login-box {
+    background: white;
+    max-width: 420px;
+    margin: auto;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.login-box h1 {
+    text-align: center;
+    color: #071b36;
+    font-size: 35px;
+}
+
+.login-box h1 span {
+    color: #1677d2;
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-top: 20px;
+    color: #071b36;
+}
+
+.login-box > p {
+    text-align: center;
+    color: #777;
+    margin: 10px 0 25px;
+}
+
+.login-box label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+}
+
+.login-box input:focus {
+    border-color: #1677d2;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background: #1677d2;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: default;
+    font-size: 16px;
+}
+
+.login-box button:hover {
+    background: #071b36;
+}
+
+#loginStatus {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.login-box > a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #1677d2;
+    text-decoration: none;
+}

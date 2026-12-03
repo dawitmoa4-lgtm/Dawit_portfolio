@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV | Dawit Moa</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            color: #333;
+            line-height: 1.6;
+            padding: 30px 15px;
+        }
+
+        .cv-container {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            padding: 45px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+        }
+
+        .cv-header {
+            text-align: center;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 22px;
+            margin-bottom: 25px;
+        }
+
+        .cv-header h1 {
+            font-size: 32px;
+            color: #1e293b;
+            margin-bottom: 5px;
+        }
+
+        .cv-header h3 {
+            color: #2563eb;
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        .contact-details {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px 20px;
+            font-size: 13px;
+        }
+
+        .contact-details a {
+            color: #444;
+            text-decoration: none;
+        }
+
+        .cv-section {
+            margin-bottom: 23px;
+        }
+
+        .cv-section h2 {
+            font-size: 18px;
+            color: #2563eb;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 6px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+
+        .cv-section p,
+        .cv-section li {
+            font-size: 14px;
+            margin-bottom: 7px;
+        }
+
+        .cv-section ul {
+            padding-left: 22px;
+        }
+
+        .item {
+            margin-bottom: 14px;
+        }
+
+        .item h3 {
+            font-size: 15px;
+            color: #1e293b;
+        }
+
+        .item .date {
+            font-size: 12px;
+            color: #777;
+            font-style: italic;
+        }
+
+        .cv-actions {
+            max-width: 850px;
+            margin: 0 auto 20px;
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .cv-btn {
+            display: inline-block;
+            padding: 12px 22px;
+            border: none;
+            border-radius: 7px;
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: default;
+        }
+
+        .back-btn {
+            background: #475569;
+        }
+
+        .download-btn {
+            background: #2563eb;
+        }
+
+        .cv-btn:hover {
+            opacity: 0.85;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .cv-container {
+                box-shadow: none;
+                padding: 20px;
+                max-width: 100%;
+            }
+
+            .cv-actions {
+                display: none;
+            }
+
+            a {
+                color: #333 !important;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .cv-container {
+                padding: 22px;
+            }
+
+            .cv-header h1 {
+                font-size: 26px;
+            }
+
+            .contact-details {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .cv-actions {
+                flex-direction: column;
+            }
+
+            .cv-btn {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- CV ACTION BUTTONS -->
+<div class="cv-actions">
+    <a href="/" class="cv-btn back-btn">
+        <i class="fas fa-arrow-left"></i> Back to Portfolio
+    </a>
+
+    <button class="cv-btn download-btn" onclick="window.print()">
+        <i class="fas fa-download"></i> Download CV (PDF)
+    </button>
+</div>
+
+<div class="cv-container">
+
+    <!-- HEADER -->
+    <header class="cv-header">
+        <h1>Dawit Moa</h1>
+        <h3>Computer Science Student | Software Developer</h3>
+
+        <div class="contact-details">
+            <span>
+                <i class="fas fa-envelope"></i>
+                dawitmoa4@gmail.com
+            </span>
+
+            <span>
+                <i class="fab fa-github"></i>
+                <a href="https://github.com/dawitmoa4-lgtm" target="_blank">
+                    GitHub
+                </a>
+            </span>
+
+            <span>
+                <i class="fab fa-linkedin"></i>
+                <a href="https://www.linkedin.com/in/dawit-moa" target="_blank">
+                    LinkedIn
+                </a>
+            </span>
+
+            <span>
+                <i class="fas fa-map-marker-alt"></i>
+                Ethiopia
+            </span>
+        </div>
+    </header>
+
+    <!-- PROFESSIONAL SUMMARY -->
+    <section class="cv-section">
+        <h2>Professional Summary</h2>
+
+        <p>
+            Final-year Computer Science student at Ambo University,
+            Woliso Campus, with an interest in software development
+            and web technologies. Interested in developing practical
+            digital solutions using modern programming technologies.
+            Experienced in IT support, troubleshooting and
+            database-driven web application development.
+        </p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="cv-section">
+        <h2>Education</h2>
+
+        <div class="item">
+            <h3>Ambo University – Woliso Campus</h3>
+            <p>Department of Computer Science</p>
+            <p>Final-Year Computer Science Student</p>
+            <span class="date">2026</span>
+        </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section class="cv-section">
+        <h2>Technical Skills</h2>
+
+        <ul>
+            <li>HTML5, CSS3 and JavaScript</li>
+            <li>Node.js and Express.js</li>
+            <li>MySQL and PostgreSQL</li>
+            <li>Web Development and Database Management</li>
+            <li>Windows Troubleshooting</li>
+            <li>Network Troubleshooting</li>
+            <li>IT Support</li>
+        </ul>
+    </section>
+
+    <!-- INTERNSHIP EXPERIENCE -->
+    <section class="cv-section">
+        <h2>Internship Experience</h2>
+
+        <div class="item">
+            <h3>Ejere District Administrative Office</h3>
+            <p>IT Support and Attendance Management System Development</p>
+            <span class="date">July – August</span>
+
+            <ul>
+                <li>Provided basic IT support and technical assistance.</li>
+                <li>Performed Windows troubleshooting.</li>
+                <li>Assisted with network troubleshooting.</li>
+                <li>Worked on attendance management system development.</li>
+                <li>Performed COC Verification and Authenticity Check.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="cv-section">
+        <h2>Projects</h2>
+
+        <div class="item">
+            <h3>Student Complaint Management System</h3>
+            <p>
+                A web-based system designed to help students submit
+                complaints and administrators manage and respond
+                to complaints.
+            </p>
+            <p>
+                <strong>Technologies:</strong>
+                HTML, CSS, JavaScript, Node.js, Express.js and PostgreSQL
+            </p>
+        </div>
+
+        <div class="item">
+            <h3>Administrative Attendance Management System</h3>
+            <p>
+                A system designed to manage employee attendance,
+                records and reports in administrative offices.
+            </p>
+            <p>
+                <strong>Technologies:</strong>
+                HTML, CSS, JavaScript, PHP and MySQL
+            </p>
+        </div>
+
+        <div class="item">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A dynamic portfolio website for presenting personal
+                information, education, skills and projects.
+            </p>
+            <p>
+                <strong>Technologies:</strong>
+                HTML, CSS, JavaScript, Node.js, Express.js and MySQL
+            </p>
+        </div>
+    </section>
+
+    <!-- LANGUAGES -->
+    <section class="cv-section">
+        <h2>Languages</h2>
+
+        <ul>
+            <li>Afaan Oromo – Excellent</li>
+            <li>English – Intermediate</li>
+            <li>Amharic – Good</li>
+        </ul>
+    </section>
+
+</div>
+
+<!-- PDF GENERATOR -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<script>
+async function downloadCV() {
+    const element = document.querySelector('.cv-container');
+
+    const options = {
+        margin: 10,
+        filename: 'Dawit_Moa_CV.pdf',
+        image: {
+            type: 'jpeg',
+            quality: 0.98
+        },
+        html2canvas: {
+            scale: 2,
+            useCORS: true
+        },
+        jsPDF: {
+            unit: 'mm',
+            format: 'a4',
+            orientation: 'portrait'
+        }
+    };
+
+    await html2pdf().set(options).from(element).save();
+}
+
+// Automatically download when requested from portfolio
+window.addEventListener('load', function () {
+    const params = new URLSearchParams(window.location.search);
+
+    if (params.get('download') === '1') {
+        downloadCV();
+    }
+});
+</script>
+</body>
+</html>
+
+</body>
+</html>

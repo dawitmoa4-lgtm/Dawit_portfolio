@@ -1,0 +1,885 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Dawit Portfolio</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>Dawit<span>.</span></h2>
+        <p class="sidebar-label">ADMIN PANEL</p>
+
+        <nav>
+            <button class="nav-item active" data-section="overview">
+                Dashboard
+            </button>
+            <button class="nav-item" data-section="profile">Profile</button>
+            <button class="nav-item" data-section="skills">Skills</button>
+            <button class="nav-item" data-section="projects">Projects</button>
+            <button class="nav-item" data-section="education">Education</button>
+            <button class="nav-item" data-section="experience">Experience</button>
+            <button class="nav-item" data-section="certificates">Certificates</button>
+            <button class="nav-item" data-section="services">Services</button>
+            <button class="nav-item" data-section="cv"> CV Management</button>
+            <button class="nav-item" data-section="social_links">Social Links</button>
+            <button class="nav-item" data-section="messages">Messages</button>
+        </nav>
+
+        <button id="logoutButton" class="logout-button">
+            Logout
+        </button>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Manage your personal portfolio website</p>
+            </div>
+            <span class="admin-badge">Administrator</span>
+        </header>
+
+<!-- DASHBOARD STATISTICS -->
+<section id="overview" class="content-section active">
+
+    <div class="stats-container">
+
+        <div class="stat-card projects-card">
+            <div class="stat-icon projects-icon">
+                <i class="fas fa-folder-open"></i>
+            </div>
+            <div>
+                <h3 id="totalProjects">0</h3>
+                <p>Total Projects</p>
+            </div>
+        </div>
+
+        <div class="stat-card skills-card">
+            <div class="stat-icon skills-icon">
+                <i class="fas fa-lightbulb"></i>
+            </div>
+            <div>
+                <h3 id="totalSkills">0</h3>
+                <p>Total Skills</p>
+            </div>
+        </div>
+
+        <div class="stat-card messages-card">
+            <div class="stat-icon messages-icon">
+                <i class="fas fa-envelope"></i>
+            </div>
+            <div>
+                <h3 id="totalMessages">0</h3>
+                <p>Total Messages</p>
+            </div>
+        </div>
+
+        <div class="stat-card certificates-card">
+            <div class="stat-icon certificates-icon">
+                <i class="fas fa-award"></i>
+            </div>
+            <div>
+                <h3 id="totalCertificates">0</h3>
+                <p>Total Certificates</p>
+            </div>
+        </div>
+
+        <div class="stat-card experience-card">
+            <div class="stat-icon experience-icon">
+                <i class="fas fa-briefcase"></i>
+            </div>
+            <div>
+                <h3 id="totalExperience">0</h3>
+                <p>Total Experience</p>
+            </div>
+        </div>
+
+        <div class="stat-card education-card">
+            <div class="stat-icon education-icon">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div>
+                <h3 id="totalEducation">0</h3>
+                <p>Total Education</p>
+            </div>
+        </div>
+         
+
+    </div>
+
+</section>
+
+
+<!-- PROFILE MANAGEMENT -->
+<section id="profile" class="content-section">
+
+    <div class="section-heading">
+        <div>
+            <h2>Manage Profile</h2>
+            <p>Update your personal information and profile picture.</p>
+        </div>
+    </div>
+
+    <div class="profile-management">
+
+        <!-- PROFILE IMAGE -->
+        <div class="profile-image-container">
+
+            <img
+                id="adminProfileImage"
+                src="/images/default-profile.png"
+                alt="Profile Picture"
+            >
+
+            <label for="profileImageInput" class="profile-camera">
+                <i class="fas fa-camera"></i>
+            </label>
+
+            <input
+                type="file"
+                id="profileImageInput"
+                accept="image/png, image/jpeg, image/webp"
+                hidden
+            >
+
+        </div>
+
+        <p id="profileImageStatus"></p>
+
+        <hr>
+
+        <!-- PROFILE INFORMATION FORM -->
+        <form id="profileForm">
+
+            <div class="form-group">
+                <label for="profileFullName">Full Name</label>
+                <input
+                    type="text"
+                    id="profileFullName"
+                    placeholder="Enter your full name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="profileTitle">Professional Title</label>
+                <input
+                    type="text"
+                    id="profileTitle"
+                    placeholder="e.g. Software Developer"
+                >
+            </div>
+
+            <div class="form-group">
+                 <label for="profileHomeIntro">Home Introduction</label>
+                 <textarea
+                   id="profileHomeIntro"
+                   rows="3"
+                   placeholder="Write a short introduction for your Home page..."
+                 ></textarea>
+            </div>
+
+
+            <div class="form-group">
+                <label for="profileBiography">Biography</label>
+                <textarea
+                    id="profileBiography"
+                    rows="5"
+                    placeholder="Write your biography..."
+                ></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="profileEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="profileEmail"
+                    placeholder="Enter your email"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="profilePhone">Phone Number</label>
+                <input
+                    type="tel"
+                    id="profilePhone"
+                    placeholder="Enter your phone number"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="profileLocation">Location</label>
+                <input
+                    type="text"
+                    id="profileLocation"
+                    placeholder="e.g. Holeta, Ethiopia"
+                >
+            </div>
+
+            <button type="submit" class="add-btn">
+                <i class="fas fa-save"></i>
+                Save Profile
+            </button>
+
+            <p id="profileFormStatus" role="status"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+      
+<!-- Skills -->
+<section id="skills" class="content-section">
+    <div class="section-heading">
+        <div>
+            <h2>Manage Skills</h2>
+            <p>Add and manage your technical skills.</p>
+        </div>
+
+        <button class="add-button" id="addSkillButton">
+            + Add Skill
+        </button>
+    </div>
+
+    <!-- Add Skill Form -->
+    <div id="skillFormContainer" style="display: none;">
+        <form id="skillForm">
+
+            <div class="form-group">
+                <label for="skillName">Skill Name</label>
+                <input
+                    type="text"
+                    id="skillName"
+                    placeholder="Example: JavaScript"
+                    required
+                >
+            </div>
+
+            
+<div class="form-group">
+    <label for="skillLevel">Skill Level (Optional)</label>
+
+    <select id="skillLevel">
+        <option value="">Select Level (Optional)</option>
+        <option value="Beginner">Beginner</option>
+        <option value="Intermediate">Intermediate</option>
+        <option value="Advanced">Advanced</option>
+        <option value="Expert">Expert</option>
+    </select>
+</div>
+
+
+            <div class="form-group">
+                <label for="skillCategory">Category</label>
+                <input
+                    type="text"
+                    id="skillCategory"
+                    placeholder="Example: Frontend Development"
+                >
+            </div>
+
+            <button type="submit" class="add-button">
+                Save Skill
+            </button>
+
+            <button type="button" id="cancelSkillButton">
+                Cancel
+            </button>
+
+            <p id="skillStatus"></p>
+        </form>
+    </div>
+
+    <!-- Skills List -->
+    <div class="management-area" id="skillsContent">
+        Skills will appear here.
+    </div>
+</section>
+
+
+        
+<!-- Projects -->
+<section id="projects" class="content-section">
+
+    <div class="section-heading">
+        <div>
+            <h2>Manage Projects</h2>
+            <p>Add and manage your portfolio projects.</p>
+        </div>
+
+        <button class="add-button" id="addProjectButton">
+            + Add Project
+        </button>
+    </div>
+
+    <!-- Add Project Form -->
+    <div id="projectFormContainer" style="display: none;">
+
+        <form id="projectForm">
+
+            <div class="form-group">
+                <label for="projectTitle">Project Title</label>
+                <input
+                    type="text"
+                    id="projectTitle"
+                    placeholder="Example: Student Complaint Management System"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="projectDescription">Description</label>
+                <textarea
+                    id="projectDescription"
+                    placeholder="Describe your project..."
+                    rows="4"
+                ></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="projectTechnologies">Technologies</label>
+                <input
+                    type="text"
+                    id="projectTechnologies"
+                    placeholder="HTML, CSS, JavaScript, Node.js"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="projectImage">Image URL</label>
+                <input
+                    type="text"
+                    id="projectImage"
+                    placeholder="images/project.png"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="projectGithub">GitHub Link</label>
+                <input
+                    type="url"
+                    id="projectGithub"
+                    placeholder="https://github.com/username/project"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="projectLive">Live Demo Link</label>
+                <input
+                    type="url"
+                    id="projectLive"
+                    placeholder="https://example.com"
+                >
+            </div>
+
+            <button type="submit" class="add-button">
+                Save Project
+            </button>
+
+            <button type="button" id="cancelProjectButton">
+                Cancel
+            </button>
+
+            <p id="projectStatus"></p>
+
+        </form>
+    </div>
+
+    <!-- Projects List -->
+    <div class="management-area" id="projectsContent">
+        Projects will appear here.
+    </div>
+
+</section>
+
+
+        
+<!-- EDUCATION SECTION -->
+
+ 
+<div id="education" class="content-section">
+
+    <div class="section-header">
+        <h2>Education Management</h2>
+
+        <button id="addEducationBtn" class="add-button">
+            + Add Education
+        </button>
+    </div>
+
+    <!-- Education Form -->
+    <div id="educationFormContainer" style="display: none;">
+
+        <h3 id="educationFormTitle">Add New Education</h3>
+
+        <form id="educationForm">
+
+            <div class="form-group">
+                <label for="institution">Institution</label>
+                <input
+                    type="text"
+                    id="institution"
+                    placeholder="Enter institution name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="department">Department</label>
+                <input
+                    type="text"
+                    id="department"
+                    placeholder="Enter department"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="qualification">Qualification</label>
+                <input
+                    type="text"
+                    id="qualification"
+                    placeholder="e.g. BSc in Computer Science"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="start_year">Start Year</label>
+                <input
+                    type="text"
+                    id="start_year"
+                    placeholder="e.g. 2022"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="end_year">End Year</label>
+                <input
+                    type="text"
+                    id="end_year"
+                    placeholder="e.g. 2026 or Present"
+                >
+            </div>
+
+            <button type="submit" class="save-button">
+                Save Education
+            </button>
+
+            <button type="button" id="cancelEducationBtn">
+                Cancel
+            </button>
+
+            <p id="educationStatus"></p>
+
+        </form>
+    </div>
+
+    <!-- Education List -->
+    <div id="educationContent"></div>
+
+</div>
+    <!--Experience-->
+     
+<div id="experience" class="content-section">
+
+    <div class="section-header">
+        <h2>Experience Management</h2>
+
+        <button id="addExperienceBtn" class="add-button">
+            + Add Experience
+        </button>
+    </div>
+
+    <!-- Experience Form -->
+    <div id="experienceFormContainer" style="display: none;">
+
+        <h3 id="experienceFormTitle">Add New Experience</h3>
+
+        <form id="experienceForm">
+
+            <div class="form-group">
+                <label for="company">Company / Organization</label>
+                <input
+                    type="text"
+                    id="company"
+                    placeholder="Enter company name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="position">Position</label>
+                <input
+                    type="text"
+                    id="position"
+                    placeholder="Enter your position"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="description">Description</label>
+                <textarea
+                    id="description"
+                    placeholder="Describe your work experience"
+                    rows="4"
+                ></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="start_date">Start Date</label>
+                <input
+                    type="date"
+                    id="start_date"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="end_date">End Date</label>
+                <input
+                    type="date"
+                    id="end_date"
+                >
+            </div>
+
+            <button type="submit" class="save-button">
+                Save Experience
+            </button>
+
+            <button type="button" id="cancelExperienceBtn">
+                Cancel
+            </button>
+
+            <p id="experienceStatus"></p>
+
+        </form>
+    </div>
+
+    <!-- Experience List -->
+    <div id="experienceContent"></div>
+
+</div>
+
+        <!-- Certificates -->
+        
+<div id="certificates" class="content-section">
+
+    <div class="section-header">
+        <h2>Certificates Management</h2>
+
+        <button id="addCertificateBtn" class="add-button">
+            + Add Certificate
+        </button>
+    </div>
+
+    <!-- Certificate Form -->
+    <div id="certificateFormContainer" style="display: none;">
+
+        <h3 id="certificateFormTitle">Add New Certificate</h3>
+
+        <form id="certificateForm">
+
+            <div class="form-group">
+                <label for="certificateTitle">Certificate Title</label>
+                <input
+                    type="text"
+                    id="certificateTitle"
+                    placeholder="Enter certificate title"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="certificateIssuer">Issuing Organization</label>
+                <input
+                    type="text"
+                    id="certificateIssuer"
+                    placeholder="Enter issuing organization"
+                    required
+                >
+            </div>
+
+            <!-- Certificate Image Upload -->
+             <div class="form-group">
+
+                <label for="certificateFile">
+                 Upload Certificate Image
+                </label>
+
+                 <input
+                  type="file"
+                  id="certificateFile"
+                  accept="image/png, image/jpeg, image/webp"
+                >
+
+                <small>
+                Allowed formats: JPG, PNG, WEBP. Maximum size: 5MB.
+                </small>
+
+             <div id="certificateImagePreview" style="margin-top: 15px;">
+            </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="certificateIssueDate">Issue Date</label>
+                <input
+                    type="date"
+                    id="certificateIssueDate"
+                >
+            </div>
+
+            <button type="submit" class="save-button">
+                Save Certificate
+            </button>
+
+            <button type="button" id="cancelCertificateBtn">
+                Cancel
+            </button>
+
+            <p id="certificateStatus"></p>
+
+        </form>
+    </div>
+
+    <!-- Certificate List -->
+    <div id="certificatesContent"></div>
+
+</div>
+
+
+        <!-- Services -->
+        
+<div id="services" class="content-section">
+
+    <div class="section-header">
+        <h2>Services Management</h2>
+
+        <button id="addServiceBtn" class="add-button">
+            + Add Service
+        </button>
+    </div>
+
+    <!-- Service Form -->
+    <div id="serviceFormContainer" style="display: none;">
+
+        <h3 id="serviceFormTitle">Add New Service</h3>
+
+        <form id="serviceForm">
+
+            <div class="form-group">
+                <label for="serviceTitle">Service Title</label>
+
+                <input
+                    type="text"
+                    id="serviceTitle"
+                    placeholder="Enter service title"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="serviceDescription">
+                    Service Description
+                </label>
+
+                <textarea
+                    id="serviceDescription"
+                    rows="5"
+                    placeholder="Describe your service..."
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit" class="save-button">
+                Save Service
+            </button>
+
+            <button
+                type="button"
+                id="cancelServiceBtn"
+            >
+                Cancel
+            </button>
+
+            <p id="serviceStatus"></p>
+
+        </form>
+    </div>
+
+    <!-- Services List -->
+    <div id="servicesContent"></div>
+
+</div>
+
+
+
+<!-- CV MANAGEMENT -->
+<div id="cv" class="content-section">
+
+    <div class="section-header">
+        <h2>CV Management</h2>
+
+        <button type="button" id="addCVBtn" class="add-btn">
+            <i class="fas fa-plus"></i> Add CV
+        </button>
+    </div>
+
+    <!-- CV FORM -->
+    <div id="cvFormContainer" style="display: none;">
+
+        <h3 id="cvFormTitle">Upload New CV</h3>
+
+        <form id="cvForm" enctype="multipart/form-data">
+
+            <div class="form-group">
+                <label for="cvTitle">CV Title</label>
+                <input
+                    type="text"
+                    id="cvTitle"
+                    placeholder="e.g. Dawit Moa CV"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="cvDescription">Description</label>
+                <textarea
+                    id="cvDescription"
+                    rows="3"
+                    placeholder="Enter CV description..."
+                    required
+                ></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="cvFile">Upload CV (PDF)</label>
+                <input
+                    type="file"
+                    id="cvFile"
+                    accept=".pdf,application/pdf"
+                >
+                <small>Only PDF files are allowed.</small>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" id="saveCVBtn" class="save-button">
+                    Save CV
+                </button>
+
+                <button type="button" id="cancelCVBtn">
+                    Cancel
+                </button>
+            </div>
+
+            <p id="cvStatus"></p>
+
+        </form>
+    </div>
+
+    <!-- CV LIST -->
+    <div id="cvContent">
+        <p>Loading CV...</p>
+    </div>
+
+</div>
+
+
+        <!-- Social Links -->
+        <section id="social_links" class="content-section">
+            <div class="section-header">
+    <h2>Social Links Management</h2>
+    <button type="button" id="addSocialLinkBtn" class="add-btn">
+        + Add Social Link
+    </button>
+</div>
+
+<div id="socialLinkFormContainer" style="display: none;">
+
+    <h3 id="socialLinkFormTitle">Add Social Link</h3>
+
+    <form id="socialLinkForm">
+
+        <div class="form-group">
+            <label for="socialPlatform">Platform</label>
+
+            <select id="socialPlatform" required>
+                <option value="">Select Platform</option>
+                <option value="GitHub">GitHub</option>
+                <option value="LinkedIn">LinkedIn</option>
+                <option value="YouTube">YouTube</option>
+                <option value="Facebook">Facebook</option>
+                <option value="Instagram">Instagram</option>
+                <option value="Telegram">Telegram</option>
+                <option value="Email">Email</option>
+                <option value="Tiktok">Tiktok</option>
+                <option value="Other">Other</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="socialUrl">Profile URL</label>
+
+            <input
+                type="url"
+                id="socialUrl"
+                placeholder="https://example.com/your-profile"
+                required
+            >
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" id="saveSocialLinkBtn">
+                Save Social Link
+            </button>
+
+            <button type="button" id="cancelSocialLinkBtn">
+                Cancel
+            </button>
+        </div>
+
+        <p id="socialLinkStatus"></p>
+
+    </form>
+</div>
+
+<div id="socialLinksContent">
+    <p>Loading social links...</p>
+</div>
+        </section>
+
+<!-- MESSAGES MANAGEMENT -->
+<div id="messages" class="content-section">
+
+    <div class="section-header">
+        <h2>Messages Management</h2>
+
+        <button type="button" id="refreshMessagesBtn" class="add-btn">
+            <i class="fas fa-sync-alt"></i> Refresh
+        </button>
+    </div>
+
+    <div id="messagesStatus"></div>
+
+    <div id="messagesContent">
+        <p>Loading messages...</p>
+    </div>
+
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
